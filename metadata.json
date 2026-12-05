@@ -1,0 +1,8 @@
+{
+  "name": "NEESOWAH — The AI Product Director Roadmap",
+  "description": "A practical 7-day one-on-one guided training combining branding, creative direction, product design, and AI software development.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
